@@ -1,0 +1,38 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\labs\\lab19\\lab19\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0D9D1CC1-589B-4848-93A0-28F707434DF0}|lab19\\lab19.vcxproj|E:\\labs\\lab19\\lab19\\lab19\\Source.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0D9D1CC1-589B-4848-93A0-28F707434DF0}|lab19\\lab19.vcxproj|solutionrelative:lab19\\Source.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Source.c",
+              "DocumentMoniker": "E:\\labs\\lab19\\lab19\\lab19\\Source.c",
+              "RelativeDocumentMoniker": "lab19\\Source.c",
+              "ToolTip": "E:\\labs\\lab19\\lab19\\lab19\\Source.c",
+              "RelativeToolTip": "lab19\\Source.c",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAAAFoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-12-17T22:24:27.518Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
